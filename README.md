@@ -1,5 +1,8 @@
 # Ex. No: 10 – Packet Tracer: Subnetting Scenario
-# Date: ___________
+# Date: _______08/12/2026____
+KEERTHIVASAN A
+21223060124
+
 ________________________________________<br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -18,6 +21,8 @@ ________________________________________<br>
 ________________________________________
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 serial link, each router connected to two switches with PCs attached.)<br>
+<img width="1919" height="1079" alt="Screenshot 2026-12-08 090828" src="https://github.com/user-attachments/assets/759ca65d-00e9-4f86-8803-346da119457f" />
+
 ________________________________________
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -113,7 +118,13 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
-•	Successful pings PC ↔ PC<br>
+<img width="1918" height="1079" alt="Screenshot 2026-12-08 091101" src="https://github.com/user-attachments/assets/7c052276-5386-4ec6-a726-ed1d5fc60ef6" />
+ <img width="1908" height="1075" alt="Screenshot 2026-12-08 091339" src="https://github.com/user-attachments/assets/0966df59-96b2-4077-b39d-52963020a8f5" />
+•	Successful pings 
+<img width="1912" height="1079" alt="Screenshot 2026-12-08 091538" src="https://github.com/user-attachments/assets/69503042-8a56-4f5d-8b31-7aad58749175" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-08 090847" src="https://github.com/user-attachments/assets/426da550-2ff8-4a21-af72-962226913833" />
+<img width="1163" height="600" alt="Screenshot 2026-12-08 090856" src="https://github.com/user-attachments/assets/435fb607-948a-4387-b9db-2aa42bf1041f" />
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Routers, switches, and PCs were configured with correct addressing. Connectivity within LANs and across WAN was verified.
